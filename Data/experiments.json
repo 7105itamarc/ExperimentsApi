@@ -50,7 +50,7 @@
   {
     "Id": 7,
     "Name": "specialProject",
-    "Location": "Nofit",
+    "Location": "nofit",
     "Type": "startingProject",
     "Date": "2026-11-17T12:34:43.428Z",
     "Status": "InProgress"
