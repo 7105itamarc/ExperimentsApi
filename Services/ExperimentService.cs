@@ -37,7 +37,7 @@ public class ExperimentService : IExperimentService
             Status = experiment.Status.ToString()
         };
     }
-    public async Task<ExperimentSummaryDto> CreateAsync(ExperimentOutputDto dto)
+    public async Task<ExperimentSummaryDto> CreateAsync(ExperimentInputDto dto)
     {
         ExperimentStatus status = ParseStatus(dto.Status);
         if (dto.Date is null) { throw new ArgumentException("Date is Required"); }
@@ -70,7 +70,7 @@ public class ExperimentService : IExperimentService
         return status;
     }
 
-    public async Task<ExperimentSummaryDto?> UpdateAsync(int id, ExperimentOutputDto dto)
+    public async Task<ExperimentSummaryDto?> UpdateAsync(int id, ExperimentInputDto dto)
     {
         ExperimentStatus status = ParseStatus(dto.Status);
         if (dto.Date is null) { throw new ArgumentException("Date is Required"); }

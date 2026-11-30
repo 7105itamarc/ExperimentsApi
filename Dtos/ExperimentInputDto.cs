@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace ExperimentsApi.Dtos;
 
-public class ExperimentOutputDto
+public class ExperimentInputDto
 {
     [Required]
     [StringLength(100)]

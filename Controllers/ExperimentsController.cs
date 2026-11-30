@@ -35,7 +35,7 @@ public class ExperimentsController : ControllerBase
     [HttpPost]
     [ProducesResponseType(StatusCodes.Status201Created)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    public async Task<ActionResult<ExperimentSummaryDto>> Create(ExperimentOutputDto dto)
+    public async Task<ActionResult<ExperimentSummaryDto>> Create(ExperimentInputDto dto)
     {
         try
         {
@@ -54,7 +54,7 @@ public class ExperimentsController : ControllerBase
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
 
-    public async Task<ActionResult<ExperimentSummaryDto>> Update(int id, ExperimentOutputDto dto)
+    public async Task<ActionResult<ExperimentSummaryDto>> Update(int id, ExperimentInputDto dto)
     {
         try
         {
